@@ -18,6 +18,7 @@ public class ReportType {
 	public static final String FbaLongTermStorageFeeReport = "GET_FBA_FULFILLMENT_LONGTERM_STORAGE_FEE_CHARGES_DATA";
 	public static final String ProductAdvertReport = "GET_PADS_PRODUCT_PERFORMANCE_OVER_TIME_WEEKLY_DATA_TSV";
 	public static final String SettlementReport = "GET_V2_SETTLEMENT_REPORT_DATA_FLAT_FILE_V2";
+	public static final String FBAPaymentReport = "GET_V2_SETTLEMENT_REPORT_DATA_FLAT_FILE_V2";
 	public static final String FBAInventoryHealthReport ="GET_FBA_FULFILLMENT_INVENTORY_HEALTH_DATA";
 	public static final String FBAReturnsReport ="GET_FBA_FULFILLMENT_CUSTOMER_RETURNS_DATA";
 	public static final String FBMReturnsReport ="GET_FLAT_FILE_RETURNS_DATA_BY_RETURN_DATE";

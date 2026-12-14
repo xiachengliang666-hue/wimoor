@@ -32,7 +32,7 @@
 		<spring-cloud-alibaba.version>2021.0.5.0</spring-cloud-alibaba.version>
 		<druid.version>1.2.4</druid.version>
 		<mybatis-plus.version>3.4.3</mybatis-plus.version>
-		<lombok.version>1.18.18</lombok.version>
+		<lombok.version>1.18.36</lombok.version>
 		<okhttp3.version>4.10.0</okhttp3.version>
 		<javax-validator.version>2.0.1.Final</javax-validator.version>
 		<hutool.version>5.8.5</hutool.version>
@@ -48,6 +48,7 @@
 		<dependency>
 			<groupId>org.projectlombok</groupId>
 			<artifactId>lombok</artifactId>
+			<version>${lombok.version}</version>
 		</dependency>
 		<dependency>
 			<groupId>cn.hutool</groupId>
